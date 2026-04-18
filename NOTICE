@@ -1,0 +1,17 @@
+uber-go-styleguide (Claude Code plugin)
+Copyright 2026 Andrii Derkach
+
+This product includes content derived from the Uber Go Style Guide
+(https://github.com/uber-go/guide), licensed under the Apache License,
+Version 2.0:
+
+    Copyright (c) 2017 Uber Technologies, Inc.
+
+The rule files under `skills/review/{intro.md,guidelines/,performance/,style/,patterns/,linting/}`
+are copied verbatim from `uber-go/guide` at commit
+1d60a91aa5e87d443002e23c21903c49489dbde5 (2026-04-15). See `UBER_SOURCE.md`
+for pinning details and `LICENSE` for the full Apache 2.0 text.
+
+The skill wrapper (SKILL.md, plugin.json, README.md, this NOTICE) is original
+work by the plugin author and is licensed under the same Apache 2.0 terms
+to keep the repository under a single license.
